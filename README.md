@@ -1,2 +1,2 @@
 # DynaSol
-Hidden dynamics-aware representation learning for multiscale dynamical system forecasting.
+Closure-as-representation for neural forecasting of multiscale dynamical systems.

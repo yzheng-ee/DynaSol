@@ -1,0 +1,19 @@
+# Generated data and run outputs
+/data/
+/runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+
+# IDE and OS
+.idea/
+.DS_Store
